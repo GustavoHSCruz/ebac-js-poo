@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+	<main>
+		<section id="parkingMeter">
+			<h1>Parquímetro</h1>
+			<table>
+				<tr>
+					<th>Valor</th>
+					<th>Tempo</th>
+				</tr>
+				<tr>
+					<td>R$ 1,00</td>
+					<td>30 minutos</td>
+				</tr>
+				<tr>
+					<td>R$ 1,75</td>
+					<td>1 hora</td>
+				</tr>
+				<tr>
+					<td>R$ 3,00</td>
+					<td>2 horas</td>
+				</tr>
+			</table>
+		</section>
+
+		<section id="customer">
+			<h2>Cliente</h2>
+			<p>Valor disponível: R$ <span id="customerValue">0,00</span></p>
+		</section>
+
+		<form>
+			<label for="moneyInput">Insira o valor:</label>
+			<input type="number" id="moneyInput" min="1" placeholder="R$ 1,00">
+			<button type="submit" onclick="parkingMeter.insertCoin(event)" id="insertMoneyButton">Inserir</button>
+			<hr>
+			<div id="status">
+				<p>Valor inserido: R$ <span id="insertedAmount">0,00</span></p>
+				<p>Troco: R$ <span id="change">0,00</span></p>
+				<p>Tempo disponível: <span id="availableTime">0 minutos</span></p>
+			</div>
+		</form>
+	</main>
+
+	<script src="script.js"></script>
+</body>
+
+</html>
